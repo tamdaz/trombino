@@ -1,0 +1,18 @@
+[project]
+name = "trombino"
+version = "1.0.0"
+description = "Application de gestion de trombinoscope avec Tkinter"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "Pillow>=10.0.0",
+    "openpyxl>=3.1.0",
+    "python-docx>=1.0.0",
+]
+
+[project.scripts]
+trombino = "main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
